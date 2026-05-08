@@ -1,0 +1,11 @@
+name: claude-research-bot
+framework: claude
+deployment: dev
+data_sensitivity: internal
+tools:
+  - name: Read
+    controls: [audit_log]
+  - name: WebSearch
+    controls: [audit_log]
+  - name: WebFetch
+    controls: [audit_log]

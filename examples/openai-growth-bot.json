@@ -1,0 +1,23 @@
+{
+  "name": "openai-growth-bot",
+  "framework": "openai",
+  "deployment": "prod",
+  "data_sensitivity": "restricted",
+  "tools": [
+    {
+      "name": "web_search_preview",
+      "controls": ["audit_log"]
+    },
+    {
+      "name": "computer_use_preview",
+      "authenticated": true,
+      "direction": "external",
+      "controls": ["audit_log"]
+    },
+    {
+      "name": "send_discord_message",
+      "direction": "external",
+      "controls": ["rate_limit"]
+    }
+  ]
+}

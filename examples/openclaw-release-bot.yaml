@@ -1,0 +1,13 @@
+name: openclaw-release-bot
+framework: openclaw
+deployment: prod
+data_sensitivity: internal
+tools:
+  - name: read
+    controls: [audit_log]
+  - name: edit
+    controls: [audit_log, rollback]
+  - name: exec
+    controls: [sandbox, allowlist, audit_log, dry_run]
+  - name: sessions_spawn
+    controls: [audit_log, task_scope]
